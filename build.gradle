@@ -1,14 +1,3 @@
-plugins { id 'com.android.application' }
-
-android {
-    namespace 'com.example.clayoverlay'
-    compileSdk 35
-
-    defaultConfig {
-        applicationId 'com.example.clayoverlay'
-        minSdk 26
-        targetSdk 32
-        versionCode 1
-        versionName '1.0'
-    }
+plugins {
+    id 'com.android.application' version '8.7.3' apply false
 }
